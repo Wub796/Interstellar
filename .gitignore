@@ -24,3 +24,5 @@ analysis/
 *.env
 .workers-out/
 .wrangler/
+.vercel
+.env*

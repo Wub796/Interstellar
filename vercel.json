@@ -3,5 +3,23 @@
   "framework": null,
   "installCommand": "pnpm install --frozen-lockfile",
   "buildCommand": "WISP_URL=wss://api.freebuff.is-a.dev/ pnpm build:netlify && node scripts/vercel-static.mjs",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/gh-games/1/:path*",
+      "destination": "https://raw.githubusercontent.com/qrs/x/fixy/:path*"
+    },
+    {
+      "source": "/gh-games/2/:path*",
+      "destination": "https://raw.githubusercontent.com/3v1/V5-Assets/main/:path*"
+    },
+    {
+      "source": "/gh-games/3/:path*",
+      "destination": "https://raw.githubusercontent.com/3v1/V5-Retro/master/:path*"
+    },
+    {
+      "source": "/gh-games/4/:path*",
+      "destination": "https://raw.githubusercontent.com/xbubbo/V6-Assets/main/:path*"
+    }
+  ]
 }
