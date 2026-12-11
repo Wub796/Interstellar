@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "pnpm install --frozen-lockfile",
-  "buildCommand": "WISP_URL=wss://api.freebuff.is-a.dev/ pnpm build:netlify && node scripts/vercel-static.mjs",
+  "buildCommand": "WISP_URL=wss://freebuff-wisp.onrender.com/ pnpm build:netlify && node scripts/vercel-static.mjs",
   "outputDirectory": "dist",
   "rewrites": [
     {
