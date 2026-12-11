@@ -1,19 +1,7 @@
 {
-  "version": 2,
-  "buildCommand": "pnpm build",
-  "builds": [
-    {
-      "src": "src/server.js",
-      "use": "@vercel/node",
-      "config": {
-        "includeFiles": ["dist/**", "dist/.runtime/**", "static/decoy/**"]
-      }
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "src/server.js"
-    }
-  ]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "WISP_URL=wss://api.freebuff.is-a.dev/ pnpm build:netlify && node scripts/vercel-static.mjs",
+  "outputDirectory": "dist"
 }
